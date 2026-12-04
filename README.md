@@ -20,4 +20,4 @@ A responsive web application that allows users to explore upcoming events and re
 - Responsive design.
 
 ## Deployment
-Hosted using GitHub Pages.
+Website deployed using GitHub Pages.
