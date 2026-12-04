@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Event Management Portal</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+
+        <!-- Navigation Bar -->
+        <header>
+            <nav>
+                <h2>Event Portal</h2>
+
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#events">Events</a></li>
+                    <li><a href="#register">Register</a></li>
+                    <li><a href="#admin-login">Admin</a></li>
+                </ul>
+
+                <button id="toggle-theme">Dark Mode</button>
+            </nav>
+        </header>
+
+        <!-- Home Section -->
+        <section id="home">
+            <h1>Welcome to Event Management Portal</h1>
+            <p>Discover upcoming events and register for your favourite events.</p>
+            <a href="#events">Explore Events</a>
+        </section>
+
+        <!-- Upcoming Events Section -->
+        <section id="events">
+            <h2>Upcoming Events</h2>
+            <div id="event-list">
+                <!-- Events will be displayed using JavaScript -->
+            </div>
+        </section>
+
+        <!-- Registration Section -->
+        <section id="register">
+            <h2>Event Registration</h2>
+
+            <form id="registration-form">
+
+                <label for="name_input">Full Name</label>
+                <input type="text" id="name_input" required>
+
+                <label for="email_input">Email</label>
+                <input type="email" id="email_input" required>
+
+                <label for="phone_input">Phone Number</label>
+                <input type="tel" id="phone_input" required>
+
+                <label for="event_select">Select Event</label>
+                <select id="event_select" required>
+                    <option value="">Choose an event</option>
+                </select>
+
+                <button type="submit">Register Now</button>
+
+            </form>
+
+            <div id="registration-result"></div>
+        </section>
+
+        <!-- Admin Login Section -->
+        <section id="admin-login" style="display: none;">
+            <h2>Admin Login</h2>
+
+            <form id="admin-form">
+
+                <label for="input_username">Username</label>
+                <input type="text" id="input_username" required>
+
+                <label for="input_password">Password</label>
+                <input type="password" id="input_password" required>
+
+                <button type="submit">Login</button>
+
+            </form>
+        </section>
+
+        <!-- Admin Dashboard -->
+        <section id="admin-dashboard" style="display: none;">
+            <h2>Admin Dashboard</h2>
+
+            <div id="registration-records">
+                <!-- Registration records will be displayed here -->
+            </div>
+        </section>
+
+        <!-- JavaScript -->
+        <script src="script.js"></script>
+
+    </body>
+</html>
